@@ -8,16 +8,16 @@
   </head>
   <body>
     <h1>Rock Paper Scissors</h1>
-    <div class="choices">
-      <div class="choice" id="rock">
-        <img src="./images/rock.png" />
-      </div>
-      <div class="choice" id="paper">
-        <img src="./images/paper.png" />
-      </div>
-      <div class="choice" id="scissors">
-        <img src="./images/scissors.png" />
-      </div>
+    <div class="choices" aria-label="Choose your move">
+      <button class="choice" id="rock" type="button" aria-label="Choose rock">
+        <img src="./images/rock.png" alt="" />
+      </button>
+      <button class="choice" id="paper" type="button" aria-label="Choose paper">
+        <img src="./images/paper.png" alt="" />
+      </button>
+      <button class="choice" id="scissors" type="button" aria-label="Choose scissors">
+        <img src="./images/scissors.png" alt="" />
+      </button>
     </div>
 
     <div class="score-board">
@@ -32,7 +32,7 @@
     </div>
 
     <div class="msg-container">
-      <p id="msg">Play your move</p>
+      <p id="msg" role="status" aria-live="polite" aria-atomic="true">Play your move</p>
     </div>
     <script src="app.js"></script>
   </body>
