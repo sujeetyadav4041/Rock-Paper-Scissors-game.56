@@ -74,3 +74,69 @@ img {
   padding: 1rem;
   border-radius: 1rem;
 }
+
+/* Keep the game comfortable to use on smaller screens. */
+@media (max-width: 600px) {
+  h1 {
+    height: auto;
+    padding: 1rem 0.5rem;
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .choices {
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 3rem 1rem 0;
+  }
+
+  .choice {
+    width: 110px;
+    height: 110px;
+  }
+
+  img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .score-board {
+    gap: 2rem;
+    margin-top: 2.5rem;
+    font-size: 1.25rem;
+  }
+
+  #user-score,
+  #comp-score {
+    font-size: 3rem;
+  }
+
+  .msg-container {
+    margin: 3rem 1rem 1rem;
+  }
+
+  #msg {
+    display: inline-block;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    padding: 0.75rem 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .choices {
+    gap: 0.5rem;
+  }
+
+  .choice {
+    width: 90px;
+    height: 90px;
+  }
+
+  img {
+    width: 82px;
+    height: 82px;
+  }
+}
