@@ -61,3 +61,16 @@ choices.forEach((choice) => {
     playGame(userChoice);
   });
 });
+
+
+// Reset both scores so a new match can start.
+const resetButton = document.querySelector("#reset-game");
+
+resetButton.addEventListener("click", () => {
+  userScore = 0;
+  compScore = 0;
+  userScorePara.innerText = userScore;
+  compScorePara.innerText = compScore;
+  msg.innerText = "Scores reset. Play your move.";
+  msg.style.backgroundColor = "#081b31";
+});
